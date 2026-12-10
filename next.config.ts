@@ -15,6 +15,12 @@ const nextConfig: NextConfig = {
           "https://www.omprakash.org/global/distribute-aid/crowdfund/hrt---harm-reduction-toolkit",
         permanent: false,
       },
+      {
+        source: "/ship-lifesaving-medical-equipment",
+        destination:
+          "https://www.omprakash.org/global/distribute-aid/crowdfund/send-aid-to-the-levant",
+        permanent: false,
+      },
     ];
   },
 
