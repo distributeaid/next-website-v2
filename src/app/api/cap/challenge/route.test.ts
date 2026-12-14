@@ -1,11 +1,10 @@
 import { afterEach, describe, expect, it, vi } from "vitest";
+import getCap from "../cap";
+import { POST } from "./route";
 
 vi.mock("../cap", () => ({
   default: vi.fn(),
 }));
-
-import getCap from "../cap";
-import { POST } from "./route";
 
 const FAILURE = {
   success: false,
