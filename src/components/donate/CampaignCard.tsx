@@ -89,7 +89,7 @@ const CampaignCard: FC<Props> = forwardRef<HTMLDivElement, Props>(
                 {title}
               </Heading>
               <Box asChild mb="4">
-                <Text size="3">Goal: {currencyFormatter(goal)}</Text>
+                <Text size="3">Goal: {currencyFormatter(goal, "$")}</Text>
               </Box>
             </Box>
             <Flex gap="2" wrap={"wrap"} mx="1" mb="3" mt="auto">
